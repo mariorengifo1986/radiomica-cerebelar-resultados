@@ -1,0 +1,4 @@
+fuente,n,excluidas_vol_menor_50ml,vol_min,vol_max,atipicos,rho_edad_NC,n_NC
+adni,416,0,57.2,150.7,1,-0.31,139
+brainlat,481,0,60.5,167.1,2,-0.16,147
+nacc,753,3,55.5,163.5,2,-0.27,381

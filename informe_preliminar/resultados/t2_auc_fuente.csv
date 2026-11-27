@@ -1,0 +1,3 @@
+subconjunto,n,AUC_adni_vs_resto,AUC_brainlat_vs_resto,AUC_nacc_vs_resto,AUC_macro
+todos,1650,0.871,0.886,0.787,0.848
+solo controles,667,0.841,0.912,0.782,0.845

@@ -1,0 +1,108 @@
+caracteristica,n,media,de,mediana,p25,p75,minimo,maximo
+shape_Elongation,1650,0.507,0.0323,0.506,0.486,0.527,0.344,0.623
+shape_Flatness,1650,0.449,0.0308,0.449,0.430,0.469,0.290,0.571
+shape_LeastAxisLength,1650,42.10,2.24,42.16,40.65,43.66,26.36,48.83
+shape_MajorAxisLength,1650,93.92,5.21,93.77,90.48,97.09,77.43,140.3
+shape_Maximum2DDiameterColumn,1650,99.52,4.83,99.50,96.42,102.6,80.78,133.0
+shape_Maximum2DDiameterRow,1650,59.43,3.21,59.44,57.27,61.41,50.80,85.63
+shape_Maximum2DDiameterSlice,1650,99.56,4.77,99.41,96.42,102.5,82.10,131.9
+shape_Maximum3DDiameter,1650,100.2,4.75,100.1,97.22,103.3,82.45,135.5
+shape_MeshVolume,1650,113 819,13 416,113 843,104 560,122 324,55 546,167 147
+shape_MinorAxisLength,1650,47.52,2.43,47.46,45.82,49.13,39.54,55.06
+shape_Sphericity,1650,0.542,0.0599,0.548,0.501,0.589,0.326,0.664
+shape_SurfaceArea,1650,21 169,2 787,20 841,19 163,22 804,14 460,36 631
+shape_SurfaceVolumeRatio,1650,0.187,0.0260,0.182,0.169,0.199,0.141,0.389
+shape_VoxelVolume,1650,113 978,13 425,114 026,104 726,122 465,55 758,167 319
+firstorder_10Percentile,1650,-0.418,0.204,-0.395,-0.528,-0.276,-1.40,0.195
+firstorder_90Percentile,1650,1.09,0.171,1.10,1.03,1.18,-0.166,1.64
+firstorder_Energy,1650,52 013,12 387,50 670,43 999,58 442,20 208,122 185
+firstorder_Entropy,1650,3.18,0.147,3.17,3.08,3.27,2.50,3.74
+firstorder_InterquartileRange,1650,0.706,0.105,0.689,0.635,0.764,0.466,1.32
+firstorder_Kurtosis,1650,3.09,0.435,2.99,2.79,3.32,1.98,6.08
+firstorder_Maximum,1650,2.07,0.401,2.01,1.85,2.21,0.483,9.09
+firstorder_MeanAbsoluteDeviation,1650,0.444,0.0510,0.438,0.410,0.474,0.272,0.723
+firstorder_Mean,1650,0.307,0.182,0.327,0.212,0.431,-0.722,0.918
+firstorder_Median,1650,0.307,0.207,0.331,0.191,0.453,-0.781,0.932
+firstorder_Minimum,1650,-1.93,0.302,-1.91,-2.14,-1.70,-2.87,-1.05
+firstorder_Range,1650,3.99,0.523,3.94,3.68,4.23,2.14,11.55
+firstorder_RobustMeanAbsoluteDeviation,1650,0.303,0.0418,0.298,0.275,0.326,0.195,0.533
+firstorder_RootMeanSquared,1650,0.668,0.0698,0.664,0.626,0.704,0.435,1.08
+firstorder_Skewness,1650,-0.187,0.376,-0.165,-0.486,0.0564,-1.55,0.999
+firstorder_TotalEnergy,1650,51 370,12 401,50 138,43 257,58 029,20 208,122 185
+firstorder_Uniformity,1650,0.132,0.0153,0.132,0.121,0.141,0.0831,0.203
+firstorder_Variance,1650,0.324,0.0680,0.315,0.277,0.362,0.112,0.757
+glcm_Autocorrelation,1650,106.5,24.95,106.2,87.69,123.0,23.63,195.7
+glcm_ClusterProminence,1650,895.4,399.8,811.9,640.8,1 057,88.65,5 147
+glcm_ClusterShade,1650,2.20,28.32,0.512,-17.72,16.09,-174.5,139.4
+glcm_ClusterTendency,1650,17.07,4.05,16.50,14.27,19.22,5.70,44.55
+glcm_Contrast,1650,2.91,1.03,2.67,2.16,3.38,0.869,8.41
+glcm_Correlation,1650,0.705,0.0869,0.718,0.640,0.773,0.454,0.912
+glcm_DifferenceAverage,1650,1.21,0.235,1.16,1.04,1.33,0.611,2.25
+glcm_DifferenceEntropy,1650,2.02,0.192,2.00,1.88,2.14,1.40,2.72
+glcm_DifferenceVariance,1650,1.37,0.407,1.29,1.06,1.58,0.492,3.31
+glcm_Id,1650,0.586,0.0453,0.592,0.559,0.619,0.429,0.732
+glcm_Idm,1650,0.545,0.0558,0.552,0.512,0.585,0.350,0.720
+glcm_Idmn,1650,0.990,0.00237,0.991,0.989,0.992,0.981,0.999
+glcm_Idn,1650,0.937,0.00857,0.938,0.932,0.943,0.907,0.975
+glcm_Imc1,1650,-0.193,0.0564,-0.198,-0.237,-0.150,-0.389,-0.0614
+glcm_Imc2,1650,0.814,0.0733,0.833,0.766,0.871,0.543,0.959
+glcm_InverseVariance,1650,0.454,0.0182,0.458,0.447,0.465,0.351,0.497
+glcm_JointAverage,1650,10.07,1.24,10.12,9.17,10.93,4.65,13.91
+glcm_JointEnergy,1650,0.0303,0.00779,0.0301,0.0247,0.0354,0.0107,0.0669
+glcm_JointEntropy,1650,5.66,0.340,5.63,5.43,5.88,4.41,6.94
+glcm_MCC,1650,0.769,0.0920,0.785,0.702,0.844,0.474,1.000
+glcm_MaximumProbability,1650,0.0707,0.0202,0.0705,0.0559,0.0845,0.0221,0.142
+glcm_SumAverage,1650,20.14,2.48,20.25,18.34,21.86,9.30,27.81
+glcm_SumEntropy,1650,4.01,0.155,4.00,3.91,4.11,3.30,4.68
+glcm_SumSquares,1650,5.00,1.10,4.84,4.22,5.59,1.85,11.79
+gldm_DependenceEntropy,1650,6.96,0.190,6.96,6.83,7.07,6.36,7.77
+gldm_DependenceNonUniformity,1650,7 994,1 747,7 723,6 815,8 828,3 887,17 136
+gldm_DependenceNonUniformityNormalized,1650,0.0692,0.0123,0.0662,0.0607,0.0750,0.0431,0.126
+gldm_DependenceVariance,1650,19.49,5.65,19.71,15.69,23.34,5.46,41.05
+gldm_GrayLevelNonUniformity,1650,15 209,2 553,15 070,13 476,16 712,5 866,27 735
+gldm_GrayLevelVariance,1650,5.26,1.09,5.13,4.52,5.88,1.88,12.21
+gldm_HighGrayLevelEmphasis,1650,105.6,24.94,105.3,86.80,122.0,23.74,194.5
+gldm_LargeDependenceEmphasis,1650,90.91,26.83,91.54,72.19,109.2,26.50,205.0
+gldm_LargeDependenceHighGrayLevelEmphasis,1650,10 851,3 162,10 813,8 850,12 709,2 876,27 160
+gldm_LargeDependenceLowGrayLevelEmphasis,1650,0.976,0.594,0.857,0.615,1.25,0.187,13.44
+gldm_LowGrayLevelEmphasis,1650,0.0136,0.00442,0.0126,0.0106,0.0157,0.00580,0.0705
+gldm_SmallDependenceEmphasis,1650,0.0596,0.0190,0.0559,0.0452,0.0695,0.0261,0.143
+gldm_SmallDependenceHighGrayLevelEmphasis,1650,5.19,2.88,4.57,3.00,6.53,0.692,21.57
+gldm_SmallDependenceLowGrayLevelEmphasis,1650,0.00136,3.83×10⁻⁴,0.00131,0.00110,0.00156,4.95×10⁻⁴,0.00395
+glrlm_GrayLevelNonUniformity,1650,10 461,1 549,10 392,9 407,11 416,4 271,16 967
+glrlm_GrayLevelNonUniformityNormalized,1650,0.127,0.0128,0.127,0.118,0.135,0.0839,0.194
+glrlm_GrayLevelVariance,1650,5.42,1.01,5.29,4.73,5.98,2.05,11.56
+glrlm_HighGrayLevelRunEmphasis,1650,101.3,24.78,100.6,82.66,117.8,23.85,189.2
+glrlm_LongRunEmphasis,1650,2.76,0.582,2.72,2.34,3.13,1.54,5.84
+glrlm_LongRunHighGrayLevelEmphasis,1650,306.2,72.83,298.9,259.6,347.8,89.41,734.5
+glrlm_LongRunLowGrayLevelEmphasis,1650,0.0342,0.0174,0.0304,0.0234,0.0422,0.0119,0.392
+glrlm_LowGrayLevelRunEmphasis,1650,0.0146,0.00482,0.0136,0.0113,0.0170,0.00619,0.0741
+glrlm_RunEntropy,1650,4.37,0.147,4.37,4.28,4.46,3.80,5.01
+glrlm_RunLengthNonUniformity,1650,48 978,10 018,47 851,42 203,54 407,23 627,95 976
+glrlm_RunLengthNonUniformityNormalized,1650,0.585,0.0551,0.579,0.546,0.618,0.414,0.761
+glrlm_RunPercentage,1650,0.717,0.0499,0.714,0.683,0.751,0.541,0.862
+glrlm_RunVariance,1650,0.759,0.293,0.731,0.548,0.940,0.195,2.36
+glrlm_ShortRunEmphasis,1650,0.791,0.0360,0.788,0.766,0.814,0.666,0.895
+glrlm_ShortRunHighGrayLevelEmphasis,1650,78.28,21.65,77.10,61.42,92.86,15.89,156.8
+glrlm_ShortRunLowGrayLevelEmphasis,1650,0.0121,0.00373,0.0113,0.00947,0.0139,0.00487,0.0517
+glszm_GrayLevelNonUniformity,1650,519.2,165.1,491.4,399.9,610.0,158.6,1 207
+glszm_GrayLevelNonUniformityNormalized,1650,0.111,0.0173,0.107,0.0979,0.123,0.0732,0.168
+glszm_GrayLevelVariance,1650,9.68,1.96,9.55,8.31,10.86,4.40,16.65
+glszm_HighGrayLevelZoneEmphasis,1650,70.23,20.95,68.73,53.25,83.35,23.05,145.9
+glszm_LargeAreaEmphasis,1650,368 810,185 175,333 986,229 912,474 515,48 242,1.40×10⁶
+glszm_LargeAreaHighGrayLevelEmphasis,1650,3.65×10⁷,1.43×10⁷,3.59×10⁷,2.62×10⁷,4.49×10⁷,5.35×10⁶,1.28×10⁸
+glszm_LargeAreaLowGrayLevelEmphasis,1650,4 432,3 824,3 257,1 955,5 821,362.0,63 689
+glszm_LowGrayLevelZoneEmphasis,1650,0.0327,0.0139,0.0294,0.0230,0.0392,0.0101,0.144
+glszm_SizeZoneNonUniformity,1650,1 649,853.6,1 422,1 016,2 063,405.9,5 593
+glszm_SizeZoneNonUniformityNormalized,1650,0.325,0.0313,0.318,0.303,0.346,0.245,0.428
+glszm_SmallAreaEmphasis,1650,0.589,0.0297,0.583,0.568,0.610,0.506,0.680
+glszm_SmallAreaHighGrayLevelEmphasis,1650,43.12,14.46,41.64,31.13,51.84,15.87,97.77
+glszm_SmallAreaLowGrayLevelEmphasis,1650,0.0199,0.00829,0.0180,0.0142,0.0237,0.00639,0.0983
+glszm_ZoneEntropy,1650,5.91,0.149,5.92,5.82,6.01,5.02,6.39
+glszm_ZonePercentage,1650,0.0427,0.0173,0.0399,0.0286,0.0527,0.0129,0.118
+glszm_ZoneVariance,1650,367 948,184 554,333 357,229 526,473 664,48 156,1.39×10⁶
+ngtdm_Busyness,1650,55.12,16.25,53.28,45.13,62.24,10.96,254.0
+ngtdm_Coarseness,1650,9.73×10⁻⁵,2.06×10⁻⁵,9.51×10⁻⁵,8.27×10⁻⁵,1.09×10⁻⁴,5.13×10⁻⁵,2.22×10⁻⁴
+ngtdm_Complexity,1650,107.5,49.69,96.66,74.97,126.2,15.89,842.3
+ngtdm_Contrast,1650,0.0325,0.00807,0.0315,0.0267,0.0375,0.00742,0.0690
+ngtdm_Strength,1650,0.0115,0.00695,0.0109,0.00923,0.0128,0.00301,0.251

@@ -1,0 +1,13 @@
+fuente,dx_h,n,edad_media,edad_sd
+adni,AD,138,75.6,8.1
+adni,MCI,139,75.5,8.1
+adni,NC,139,74.7,7.7
+brainlat,AD,220,73.0,8.3
+brainlat,FTD,114,64.8,8.6
+brainlat,NC,147,68.0,8.9
+nacc,AD,110,79.8,9.1
+nacc,FTD,75,68.9,9.4
+nacc,LBD,127,76.5,6.8
+nacc,NC,381,77.1,9.8
+nacc,PSP,8,75.2,8.7
+nacc,VaD,52,84.6,6.9

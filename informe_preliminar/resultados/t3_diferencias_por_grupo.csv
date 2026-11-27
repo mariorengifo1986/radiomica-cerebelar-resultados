@@ -1,0 +1,10 @@
+fuente,grupo,n_NC,n_grupo,rasgos,p_menor_05,esperados_por_azar,FDR_menor_05,Bonferroni,d_max_abs,centros,p05_ajust_centro,FDR_ajust_centro,Bonf_ajust_centro
+adni,AD,139,138,106,61,5.3,47,23,0.87,4,74,73,38
+adni,MCI,139,139,106,20,5.3,10,4,0.51,4,36,19,11
+brainlat,AD,147,220,106,90,5.3,90,77,1.17,8,73,72,44
+brainlat,FTD,147,114,106,78,5.3,76,38,1.05,8,53,53,35
+nacc,AD,381,110,106,37,5.3,30,9,0.76,19,56,49,23
+nacc,FTD,381,75,106,63,5.3,58,27,1.11,20,50,24,12
+nacc,LBD,381,127,106,83,5.3,81,58,0.82,19,42,28,13
+nacc,VaD,381,52,106,71,5.3,60,18,0.86,19,18,0,0
+nacc,PSP,381,8,106,36,5.3,23,1,1.74,18,20,0,0
