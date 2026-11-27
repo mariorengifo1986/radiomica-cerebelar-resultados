@@ -91,7 +91,9 @@ El agrupamiento de 844 pacientes con demencia casi no coincide con el diagnósti
 + Agrupar a los pacientes con esas características, sin usar el diagnóstico.
 + Estimar la concordancia entre los grupos obtenidos y los diagnósticos clínicos establecidos.
 
-*Pregunta de investigación.* ¿Permiten las características radiómicas del cerebelo, extraídas de la resonancia magnética, distinguir entre tipos de demencia? En términos operativos: en participantes de cohortes públicas con enfermedad de Alzheimer, demencia vascular, demencia con cuerpos de Lewy, demencia frontotemporal o parálisis supranuclear progresiva, ¿los grupos que se forman con esas características, sin usar el diagnóstico, concuerdan con el diagnóstico clínico? La hipótesis nula es que los grupos (G) y el diagnóstico (D) son independientes ($kappa = 0$); la alterna, que concuerdan más de lo esperado por azar ($kappa > 0$, prueba unilateral, $alpha = 0,05$), con relevancia clínica si $kappa gt.eq 0,60$.
+*Pregunta de investigación.* ¿Permiten las características radiómicas del cerebelo, extraídas de la resonancia magnética, distinguir entre tipos de demencia?
+
+*Hipótesis.* La hipótesis nula es que los grupos (G) y el diagnóstico (D) son independientes ($kappa = 0$); la alterna, que concuerdan más de lo esperado por azar ($kappa > 0$, prueba unilateral, $alpha = 0,05$), con relevancia clínica si $kappa gt.eq 0,60$.
 
 El análisis usa datos de acceso público o con acuerdo de uso (NACC, BrainLAT y ADNI). Los datos por paciente no se incluyen, solo tablas agregadas y figuras.
 
