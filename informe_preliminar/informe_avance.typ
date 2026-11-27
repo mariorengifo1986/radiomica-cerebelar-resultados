@@ -83,13 +83,13 @@ El agrupamiento de 844 pacientes con demencia casi no coincide con el diagnósti
 // ---------------- 1 ----------------
 = Objetivos
 
-*Objetivo general.* Evaluar si las alteraciones cerebelosas en la resonancia magnética cerebral permiten distinguir entre tipos de demencia, mediante la concordancia entre el diagnóstico clínico y los grupos de pacientes formados con características radiómicas del cerebelo.
+*Objetivo general.* Evaluar si las características radiómicas del cerebelo, extraídas de la resonancia magnética cerebral, permiten distinguir entre tipos de demencia, mediante la concordancia entre el diagnóstico clínico y los grupos de pacientes formados con esas características.
 
 *Objetivos específicos.*
 + Describir a los pacientes en sus características sociodemográficas, clínicas, cognitivas, de severidad e imagenológicas.
-+ Definir las características radiómicas cerebelares: armonizarlas entre resonadores y conservar las que son estables entre dos segmentadores.
-+ Formar grupos de pacientes con esas características, sin usar el diagnóstico.
-+ Estimar la concordancia entre los grupos y el diagnóstico clínico.
++ Extraer las características radiómicas cerebelares de la resonancia magnética y seleccionar las que representan cambios estructurales estables, es decir, las que coinciden entre dos segmentadores automáticos.
++ Agrupar a los pacientes con esas características, sin usar el diagnóstico.
++ Estimar la concordancia entre los grupos obtenidos y los diagnósticos clínicos establecidos.
 
 *Pregunta de investigación.* ¿Permiten las alteraciones cerebelosas en la resonancia magnética hacer diagnóstico diferencial entre tipos de demencia? En términos operativos: en participantes de cohortes públicas con enfermedad de Alzheimer, demencia vascular, demencia con cuerpos de Lewy, demencia frontotemporal o parálisis supranuclear progresiva, ¿los grupos que se forman con características radiómicas cerebelares, sin usar el diagnóstico, concuerdan con el diagnóstico clínico? La hipótesis nula es que los grupos (G) y el diagnóstico (D) son independientes ($kappa = 0$); la alterna, que concuerdan más de lo esperado por azar ($kappa > 0$, prueba unilateral, $alpha = 0,05$), con relevancia clínica si $kappa gt.eq 0,60$.
 
