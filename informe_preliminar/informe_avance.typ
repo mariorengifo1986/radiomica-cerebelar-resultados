@@ -93,7 +93,7 @@ El agrupamiento de 844 pacientes con demencia casi no coincide con el diagnósti
 
 *Pregunta de investigación.* ¿Permiten las características radiómicas del cerebelo, extraídas de la resonancia magnética, distinguir entre tipos de demencia?
 
-*Hipótesis.* La hipótesis nula es que los grupos (G) y el diagnóstico (D) son independientes ($kappa = 0$); la alterna, que concuerdan más de lo esperado por azar ($kappa > 0$, prueba unilateral, $alpha = 0,05$), con relevancia clínica si $kappa gt.eq 0,60$.
+*Hipótesis.* Los grupos de pacientes formados con las características radiómicas del cerebelo, sin usar el diagnóstico, concuerdan con el diagnóstico clínico más de lo esperado por azar ($kappa > 0$, prueba unilateral, $alpha = 0,05$; hipótesis nula: $kappa = 0$), con relevancia clínica si $kappa gt.eq 0,60$.
 
 El análisis usa datos de acceso público o con acuerdo de uso (NACC, BrainLAT y ADNI). Los datos por paciente no se incluyen, solo tablas agregadas y figuras.
 
